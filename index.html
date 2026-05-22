@@ -1,0 +1,71 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>하루 일본어 | JLPT 루틴 웹앱</title>
+
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <div class="app" id="app">
+    <aside class="sidebar" id="sidebar">
+      <div class="brand">
+        <div class="brand-dog" aria-hidden="true"></div>
+        <div>
+          <h1>하루 일본어</h1>
+          <p>N2/N1 루틴</p>
+        </div>
+      </div>
+
+      <nav class="side-nav" id="sideNav">
+        <button class="nav-btn active" data-tab="dashboard"><span>🏠</span>홈</button>
+        <button class="nav-btn" data-tab="routine"><span>📅</span>오늘 루틴</button>
+        <button class="nav-btn" data-tab="words"><span>📖</span>단어장</button>
+        <button class="nav-btn" data-tab="grammar"><span>✏️</span>문법 노트</button>
+        <button class="nav-btn" data-tab="reading"><span>📚</span>독해 공부</button>
+        <button class="nav-btn" data-tab="listening"><span>🎧</span>청해 공부</button>
+        <button class="nav-btn" data-tab="wrong"><span>📝</span>오답노트</button>
+        <button class="nav-btn" data-tab="mock"><span>✅</span>모의고사</button>
+        <button class="nav-btn" data-tab="dictionary"><span>🔎</span>사전</button>
+        <button class="nav-btn" data-tab="stats"><span>📊</span>통계</button>
+        <button class="nav-btn" data-tab="settings"><span>⚙️</span>설정</button>
+      </nav>
+
+      <div class="side-mascot">
+        <div class="haru mini sleep"></div>
+        <strong>오늘도 할 수 있어!</strong>
+        <small>하루가 옆에서 지켜볼게</small>
+      </div>
+    </aside>
+
+    <div class="sidebar-backdrop" id="sidebarBackdrop"></div>
+
+    <main class="main">
+      <header class="topbar">
+        <button class="hamburger" id="hamburger" aria-label="메뉴 열기">☰</button>
+        <div>
+          <p class="eyebrow">JLPT 공부를 미루는 사람을 위한</p>
+          <h2 id="pageTitle">하루 일본어</h2>
+        </div>
+        <div class="top-actions">
+          <button class="round-btn" title="알림">🔔</button>
+          <div class="profile">
+            <span class="avatar">🐶</span>
+            <div>
+              <strong>유키</strong>
+              <small id="profileGoal">N2 목표</small>
+            </div>
+          </div>
+        </div>
+      </header>
+
+      <section class="quick-status" id="quickStatus"></section>
+
+      <section class="content" id="content"></section>
+    </main>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
